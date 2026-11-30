@@ -32,7 +32,7 @@ brew install numi@0.2.2
 - `langcodec-cli` installs the `langcodec` binary.
 - `grapha` and `face` currently install macOS arm64 GitHub release tarballs.
 - `langcodec-cli` and `numi` install prebuilt GitHub release tarballs on macOS arm64, macOS x86_64, and Linux x86_64.
-- `senate` installs both the `senate` CLI and the `senated` daemon from prebuilt GitHub release tarballs on macOS arm64, macOS x86_64, Linux x86_64, and Linux arm64. If you run the background daemon, run `senate setup service install --yes` after installing or upgrading.
+- `senate` installs both the `senate` CLI and the `senated` daemon from prebuilt GitHub release tarballs on macOS arm64, Linux x86_64, and Linux arm64. If you run the background daemon, run `senate setup service install --yes` after installing or upgrading.
 - Versioned formulae are kept only for releases that publish binary assets matching the formula's supported platforms.
 
 ## Automatic Updates

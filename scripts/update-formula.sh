@@ -107,7 +107,7 @@ asset_filename() {
     numi:aarch64-apple-darwin|numi:x86_64-apple-darwin|numi:x86_64-unknown-linux-gnu)
       printf 'numi-%s-%s.tar.gz\n' "${tag}" "${target}"
       ;;
-    senate:aarch64-apple-darwin|senate:x86_64-apple-darwin|senate:x86_64-unknown-linux-gnu|senate:aarch64-unknown-linux-gnu)
+    senate:aarch64-apple-darwin|senate:x86_64-unknown-linux-gnu|senate:aarch64-unknown-linux-gnu)
       printf 'senate-%s-%s.tar.gz\n' "${tag}" "${target}"
       ;;
     *)
@@ -173,9 +173,6 @@ download_binary_shas() {
       ;;
     senate)
       if ! macos_arm_sha="$(download_sha256 "$(asset_download_url "${repo}" "${formula_name}" "${tag}" "aarch64-apple-darwin")")"; then
-        return 1
-      fi
-      if ! macos_x86_sha="$(download_sha256 "$(asset_download_url "${repo}" "${formula_name}" "${tag}" "x86_64-apple-darwin")")"; then
         return 1
       fi
       if ! linux_x86_sha="$(download_sha256 "$(asset_download_url "${repo}" "${formula_name}" "${tag}" "x86_64-unknown-linux-gnu")")"; then
@@ -339,10 +336,6 @@ class ${class_name} < Formula
     on_arm do
       url "$(asset_url "oops-rs/senate" "${formula_name}" "${formula_tag}" "aarch64-apple-darwin")"
       sha256 "${formula_macos_arm_sha}"
-    end
-    on_intel do
-      url "$(asset_url "oops-rs/senate" "${formula_name}" "${formula_tag}" "x86_64-apple-darwin")"
-      sha256 "${formula_macos_x86_sha}"
     end
   end
 
