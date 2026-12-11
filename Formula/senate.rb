@@ -2,24 +2,24 @@
 class Senate < Formula
   desc "Coordinate coding agents across repositories and committees"
   homepage "https://github.com/oops-rs/senate"
-  version "0.29.0"
+  version "0.30.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/oops-rs/senate/releases/download/v0.29.0/senate-v0.29.0-aarch64-apple-darwin.tar.gz"
-      sha256 "38885f98d2a9f19ad1503eab2e5ffbf17f42909e143f3a5751c9531ec9efac14"
+      url "https://github.com/oops-rs/senate/releases/download/v0.30.0/senate-v0.30.0-aarch64-apple-darwin.tar.gz"
+      sha256 "6f17f475186e98a861a708c5e93dc73d71c4317403bd58e3b7c4a6a49d9f13fc"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/oops-rs/senate/releases/download/v0.29.0/senate-v0.29.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8fbf39acae7e2a7be8fc848594776e08d63eac5c4612cbc90835bb5101b93171"
+      url "https://github.com/oops-rs/senate/releases/download/v0.30.0/senate-v0.30.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "a42d3634443932362cd5527b4ae2cf7be69922e083143d36f4a837577d0be605"
     end
     on_intel do
-      url "https://github.com/oops-rs/senate/releases/download/v0.29.0/senate-v0.29.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6c417aa049f3ac36f0676b9a5faf74b9110a96f16f6fbd7198c5dfe02987d15c"
+      url "https://github.com/oops-rs/senate/releases/download/v0.30.0/senate-v0.30.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9805e535184c0aa8b92503c5a25f6c1f512ee50327887f7d93710e121fe3634d"
     end
   end
 
